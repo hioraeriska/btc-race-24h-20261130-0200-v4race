@@ -87,7 +87,7 @@ function sellOrder(cid: string, qty: bigint) {
   };
 }
 
-function handleBatch(batch: any): { seq: number; orders: any[] } {
+function handleBatch(batch: any): { type: string; seq: number; orders: any[] } {
   const k: number = batch.seq;
   const bar = batch.bars[0];
   const o = BigInt(bar.o);
@@ -158,7 +158,7 @@ function handleBatch(batch: any): { seq: number; orders: any[] } {
       ladderDone = true;
     }
   }
-  return { seq: k, orders };
+  return { type: "reply", seq: k, orders };
 }
 
 const rl = readline.createInterface({
