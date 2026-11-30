@@ -36,7 +36,7 @@ import * as readline from "readline";
 const SYMBOL = "CBBTC";
 const MIN_NOTIONAL = 1000000n; // $1 in micro-USDC
 const RACE_TARGET = 350000000n; // $350 position value in race mode
-const MAX_SLIPPAGE_BPS = "1000"; // 10%
+const MAX_SLIPPAGE_BPS = 1000; // 10% (a number: the protocol schema wants a number, not a string)
 const FP_LEN = 32;
 
 // Dev schedule: 382 orders, 14 chars each (bar 4 + side 1 + amount 9).
